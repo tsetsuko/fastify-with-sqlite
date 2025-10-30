@@ -1,0 +1,21 @@
+<!-- index.ejs --->
+<!DOCTYPE html>
+<html lang="en">
+  <head></head>
+  <body>
+    <ul>
+      <% if (messages && messages.length) { %>
+        <% messages.forEach(function(message) { %>
+          <li><%= message %></li>
+        <% }) %>
+      <% } else { %>
+        <li>No messages.</li>
+      <% } %>
+    </ul>
+	<form action="/message" method="post">
+	<label for="message">New Message:</label>
+	  <input type="text" name="message" />
+	  <button type="submit">Send</button>		
+	</form>
+  </body>
+</html>
